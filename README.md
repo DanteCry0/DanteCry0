@@ -57,15 +57,6 @@ Tenho interesse em conectar **gestão, tecnologia e análise de dados** para des
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=DanteCry0&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanteCry0&layout=compact&theme=tokyonight&langs_count=8" alt="Linguagens mais utilizadas"/>
-</p>
-
----
-
 ## 📫 Entre em contato
 
 <p>
